@@ -1,4 +1,4 @@
-import Assets.Scripts.widgets as wdj
+import Assets.widgets as wdj
 
 
 if __name__ == '__main__':

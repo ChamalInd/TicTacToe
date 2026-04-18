@@ -1,5 +1,5 @@
 import customtkinter as ctk
-import Assets.Scripts.variables as vary
+import Assets.variables as vary
 import random as rd
 
 
